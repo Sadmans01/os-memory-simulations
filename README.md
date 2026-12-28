@@ -49,3 +49,14 @@ for comparing the other policies.
 
 Use positive frame/page sizes and consistent page-table entries. See
 [implementation notes](SOURCE_NOTES.md) for the address and timing models.
+
+## Sample output
+
+The page-replacement sample finishes with these fault totals (with each
+algorithm's memory trace printed before its total):
+
+```text
+FIFO Faults: 10
+LRU Faults: 9
+Optimal Faults: 7
+```
